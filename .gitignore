@@ -1,0 +1,46 @@
+# --- Python Cache ---
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# --- Virtual Environment ---
+.venv/
+venv/
+env/
+
+# --- Environment Variables ---
+.cloudflared/
+.env
+
+# --- macOS Files ---
+.DS_Store
+
+# --- Editor Settings ---
+.vscode/
+.idea/
+
+# --- Logs ---
+*.log
+default_log_file.log
+
+# --- Database / Local Data ---
+DB/memory
+dailyDB/
+
+# --- Python Tools ---
+.pytest_cache/
+.python-version
+
+# --- Others (Optional but Recommended) ---
+*.sqlite3
+*.db
+test/
+
+# shell file
+update.sh
+run_cloudflare.sh
+graph.png
+
+
+

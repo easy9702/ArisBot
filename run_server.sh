@@ -1,0 +1,1 @@
+uv run serving_ktalk.py
